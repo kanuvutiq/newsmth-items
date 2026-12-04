@@ -2,7 +2,7 @@
 
 The seeder half of a two-stage ArchiveTeam-style project for
 [newsmth.net](https://www.newsmth.net/) (水木社区/"Shuimu Community").
-[`newsmth-grab`](https://github.com/kanuvutiq/newsmth-grab)'s
+[`newsmth-grab`](https://github.com/snavorious/newsmth-grab)'s
 `pipeline.py` is stage two: it consumes `thread:<board>/<id>`/
 `board:<name>` items a tracker hands it. This is stage one.
 

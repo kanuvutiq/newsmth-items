@@ -65,7 +65,7 @@ import urllib.error
 import urllib.request
 
 UA = ("Mozilla/5.0 (compatible; newsmth-items/1.0; "
-     "+https://github.com/kanuvutiq/newsmth-items)")
+     "+https://github.com/snavorious/newsmth-items)")
 BASE = "https://www.newsmth.net"
 
 NOT_FOUND_TITLE_RE = re.compile(r"<title>水木社区-错误信息</title>")
